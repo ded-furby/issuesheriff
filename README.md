@@ -181,6 +181,9 @@ ollama pull mistral
 issuesheriff setup   # enter "mistral" when asked for Ollama model
 ```
 
+For full step-by-step local setup (install, pull model, configure, run), see
+[`docs/ollama.md`](docs/ollama.md).
+
 ### <img src="assets/icons/bolt.svg" width="14" height="14"> No AI — zero config
 
 Heuristic classification + TF-IDF duplicate detection, no API needed:
