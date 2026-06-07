@@ -1,35 +1,28 @@
 # Contributing to issuesheriff
 
-Thank you for your interest in contributing! 🎉
+Thank you for your interest! 🎉
 
-## Ways to Contribute
+## How to Contribute
 
-- **Report bugs** — open an issue with a clear description and reproduction steps
-- **Request features** — describe the use case, not just the feature
-- **Submit a PR** — fix a bug, add a feature, improve docs
+- **Report a bug** — open an Issue with steps to reproduce
+- **Request a feature** — describe the use case
+- **Submit a PR** — bug fix, new feature, or docs improvement
 
-## Getting Started
+## Setup
 
 ```bash
 git clone https://github.com/aaxnet/issuesheriff
 cd issuesheriff
 pip install -e ".[dev]"
+pytest
 ```
 
-## Pull Request Process
+## PR Process
 
-1. Fork the repository
-2. Create a branch: `git checkout -b feat/your-feature`
-3. Make your changes with tests
-4. Push and open a PR against `main`
-5. Describe **what** and **why**, not just **how**
-
-## Code Style
-
-- Follow existing code conventions
-- Keep functions small and focused
-- Add docstrings to public functions
+1. Fork → create branch (`feat/your-thing`)
+2. Make changes + tests
+3. `git push` → open PR against `main`
+4. Describe **what** and **why**
 
 ---
-
-*Built in Ukraine 🇺🇦 — PRs are always welcome.*
+*Built in Ukraine 🇺🇦 · MIT License · PRs always welcome*
